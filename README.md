@@ -1,4 +1,4 @@
-### Internship Search Portal
+## Internship Search Portal
 
 A React-based Internship Search Web App that fetches internship data from an API and allows users to filter internships based on Profile, Location, Duration, and Minimum Stipend.
 
