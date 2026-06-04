@@ -1,16 +1,46 @@
-# React + Vite
+Internship Search Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React-based Internship Search Web App that fetches internship data from an API and allows users to filter internships based on Profile, Location, Duration, and Minimum Stipend.
 
-Currently, two official plugins are available:
+ Live Demo
+https://your-app-name.vercel.app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🛠️ Tech Stack
+• React JS
+• JavaScript (ES6+)
+• HTML5
+• CSS3
+• Vite
+• REST API
 
-## React Compiler
+✨ Features
+• Fetch internships from API
+• Filter by Profile
+• Filter by Location
+• Filter by Duration
+• Filter by Minimum Stipend
+• Fast frontend filtering (no backend changes)
+• Responsive UI design 
+• Component-based architecture
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+⚙️ Installation & Setup
+• Clone repository
+git clone https://github.com/your-username/internship-search-portal.git
 
-## Expanding the ESLint configuration
+• Move to project folder
+cd internship-search-portal
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Install dependencies
+npm install
+
+# Run project
+npm run dev
+📌 API Used
+https://internshala.com/hiring/search
+📊 Functionalities
+Data fetching using useEffect
+State management using useState
+Real-time filtering without backend calls
+Clean UI with reusable components
+🙋‍♀️ Author
+Name: Radhana Patel
