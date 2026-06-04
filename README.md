@@ -2,10 +2,10 @@
 
 A React-based Internship Search Web App that fetches internship data from an API and allows users to filter internships based on Profile, Location, Duration, and Minimum Stipend.
 
-# Live Demo
+## Live Demo
 https://internship-search-portal-kzmuewh77.vercel.app/
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 - React JS
 - JavaScript (ES6+)
 - HTML5
@@ -13,7 +13,7 @@ https://internship-search-portal-kzmuewh77.vercel.app/
 - Vite
 - REST API
 
-# Features
+## Features
 - Fetch internships from API
 - Filter by Profile
 - Filter by Location
@@ -23,16 +23,16 @@ https://internship-search-portal-kzmuewh77.vercel.app/
 - Responsive UI design 
 - Component-based architecture
   
-# 📊 Functionalities
+## 📊 Functionalities
 - Data fetching using useEffect
 - State management using useState
 - Real-time filtering without backend calls
 - Clean UI with reusable components
 
-# 📌 API Used
+## 📌 API Used
 https://internshala.com/hiring/search
   
-# ⚙️ Installation & Setup
+##  Installation & Setup
 
 ```bash
 git clone https://github.com/radhanapatel33/internship-search-portal.git
